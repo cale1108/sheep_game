@@ -9,3 +9,5 @@ z: start game(&bark)
 
 x: reset game
 
+
+*ChatGPTにコーディングをまあまあ委任したのでここでの公開になりました
