@@ -11,3 +11,6 @@ x: reset game
 
 
 *ChatGPTにコーディングをまあまあ委任したのでここでの公開になりました
+
+ソースコードも公開しておきます
+https://github.com/cale1108/sheep_game/blob/main/sheep.p8.png
